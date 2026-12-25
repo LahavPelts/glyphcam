@@ -2,6 +2,10 @@
 
 Live camera to ASCII art, right in the browser.
 
+**Try it:** https://lahavpelts.github.io/glyphcam/
+
+![Glyphcam turning a picture of an autumn waterfall into colored text characters](assets/screenshot.jpg)
+
 Glyphcam turns your camera feed or a photo into text characters. It is a single HTML file with no build step and nothing to install.
 
 ## Features
